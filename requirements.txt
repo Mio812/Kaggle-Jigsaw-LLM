@@ -1,0 +1,11 @@
+torch>=2.0.0
+numpy
+pandas
+scikit-learn
+transformers>=4.36.0
+peft
+trl
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+datasets
+accelerate
+bitsandbytes
